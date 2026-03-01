@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/kyrgyz-famous-people/static/css/main.e3ed074f.css",
+    "main.js": "/kyrgyz-famous-people/static/js/main.f94c066d.js",
+    "static/js/453.23b23383.chunk.js": "/kyrgyz-famous-people/static/js/453.23b23383.chunk.js",
+    "index.html": "/kyrgyz-famous-people/index.html",
+    "main.e3ed074f.css.map": "/kyrgyz-famous-people/static/css/main.e3ed074f.css.map",
+    "main.f94c066d.js.map": "/kyrgyz-famous-people/static/js/main.f94c066d.js.map",
+    "453.23b23383.chunk.js.map": "/kyrgyz-famous-people/static/js/453.23b23383.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3ed074f.css",
+    "static/js/main.f94c066d.js"
+  ]
+}
